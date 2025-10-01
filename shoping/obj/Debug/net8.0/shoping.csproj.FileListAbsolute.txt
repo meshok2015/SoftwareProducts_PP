@@ -1,0 +1,30 @@
+C:\Users\meshok\source\repos\shoping\bin\Debug\net8.0\shoping.exe
+C:\Users\meshok\source\repos\shoping\bin\Debug\net8.0\shoping.deps.json
+C:\Users\meshok\source\repos\shoping\bin\Debug\net8.0\shoping.runtimeconfig.json
+C:\Users\meshok\source\repos\shoping\bin\Debug\net8.0\shoping.dll
+C:\Users\meshok\source\repos\shoping\bin\Debug\net8.0\shoping.pdb
+C:\Users\meshok\source\repos\shoping\obj\Debug\net8.0\shoping.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\meshok\source\repos\shoping\obj\Debug\net8.0\shoping.AssemblyInfoInputs.cache
+C:\Users\meshok\source\repos\shoping\obj\Debug\net8.0\shoping.AssemblyInfo.cs
+C:\Users\meshok\source\repos\shoping\obj\Debug\net8.0\shoping.csproj.CoreCompileInputs.cache
+C:\Users\meshok\source\repos\shoping\obj\Debug\net8.0\shoping.sourcelink.json
+C:\Users\meshok\source\repos\shoping\obj\Debug\net8.0\shoping.dll
+C:\Users\meshok\source\repos\shoping\obj\Debug\net8.0\refint\shoping.dll
+C:\Users\meshok\source\repos\shoping\obj\Debug\net8.0\shoping.pdb
+C:\Users\meshok\source\repos\shoping\obj\Debug\net8.0\shoping.genruntimeconfig.cache
+C:\Users\meshok\source\repos\shoping\obj\Debug\net8.0\ref\shoping.dll
+C:\Users\meshok\Desktop\Новая папка\shoping\bin\Debug\net8.0\shoping.exe
+C:\Users\meshok\Desktop\Новая папка\shoping\bin\Debug\net8.0\shoping.deps.json
+C:\Users\meshok\Desktop\Новая папка\shoping\bin\Debug\net8.0\shoping.runtimeconfig.json
+C:\Users\meshok\Desktop\Новая папка\shoping\bin\Debug\net8.0\shoping.dll
+C:\Users\meshok\Desktop\Новая папка\shoping\bin\Debug\net8.0\shoping.pdb
+C:\Users\meshok\Desktop\Новая папка\shoping\obj\Debug\net8.0\shoping.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\meshok\Desktop\Новая папка\shoping\obj\Debug\net8.0\shoping.AssemblyInfoInputs.cache
+C:\Users\meshok\Desktop\Новая папка\shoping\obj\Debug\net8.0\shoping.AssemblyInfo.cs
+C:\Users\meshok\Desktop\Новая папка\shoping\obj\Debug\net8.0\shoping.csproj.CoreCompileInputs.cache
+C:\Users\meshok\Desktop\Новая папка\shoping\obj\Debug\net8.0\shoping.sourcelink.json
+C:\Users\meshok\Desktop\Новая папка\shoping\obj\Debug\net8.0\shoping.dll
+C:\Users\meshok\Desktop\Новая папка\shoping\obj\Debug\net8.0\refint\shoping.dll
+C:\Users\meshok\Desktop\Новая папка\shoping\obj\Debug\net8.0\shoping.pdb
+C:\Users\meshok\Desktop\Новая папка\shoping\obj\Debug\net8.0\shoping.genruntimeconfig.cache
+C:\Users\meshok\Desktop\Новая папка\shoping\obj\Debug\net8.0\ref\shoping.dll
